@@ -1,0 +1,50 @@
+{
+  "ads_config_version": 1,
+  "global_settings": {
+    "ads_enabled": true,
+    "is_test_mode": false,
+    "show_ump_consent": true,
+    "ad_network_priority": ["admob"]
+  },
+  "ad_units": {
+    "app_open_id": "ca-app-pub-6658570461438784/5412880176",
+    "interstitial_id": "ca-app-pub-6658570461438784/8109723521",
+    "rewarded_id": "ca-app-pub-6658570461438784/2928585979"
+  },
+  "frequency_capping": {
+    "interstitial_interval_seconds": 60,
+    "interstitial_click_threshold": 3,
+    "max_interstitial_per_session": 6,
+    "app_open_cooldown_minutes": 30,
+    "rewarded_cooldown_seconds": 0
+  },
+  "placement_rules":
+    "banner": {
+      "enabled": true,
+      "type": "adaptive",
+      "position": "bottom",
+      "safe_margin_dp": 8
+    },
+    "interstitial": {
+      "enabled": true,
+      "show_loading_dialog": true,
+      "loading_delay_ms": 800,
+      "show_on_app_exit": false,
+      "show_on_back_press": false
+    },
+    "app_open": {
+      "enabled": true,
+      "show_on_first_launch": false,
+      "max_wait_time_seconds": 4
+    },
+    "native": {
+      "enabled": true,
+      "list_interval": 5,
+      "show_ad_badge": true
+    },
+    "rewarded": {
+      "enabled": true,
+      "allow_skip_prompt": true
+    }
+  }
+}
