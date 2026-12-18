@@ -20,7 +20,7 @@
   },
   "placement_rules":
     "banner": {
-      "enabled": true,
+      "enabled": false,
       "type": "adaptive",
       "position": "bottom",
       "safe_margin_dp": 8
@@ -34,11 +34,11 @@
     },
     "app_open": {
       "enabled": true,
-      "show_on_first_launch": false,
+      "show_on_first_launch": true,
       "max_wait_time_seconds": 4
     },
     "native": {
-      "enabled": true,
+      "enabled": false,
       "list_interval": 5,
       "show_ad_badge": true
     },
