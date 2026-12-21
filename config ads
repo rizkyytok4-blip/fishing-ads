@@ -12,10 +12,10 @@
     "rewarded_id": "ca-app-pub-6658570461438784/2928585979"
   },
   "frequency_capping": {
-    "interstitial_interval_seconds": 60,
+    "interstitial_interval_seconds": 360,
     "interstitial_click_threshold": 3,
     "max_interstitial_per_session": 6,
-    "app_open_cooldown_minutes": 30,
+    "app_open_cooldown_minutes": 10,
     "rewarded_cooldown_seconds": 0
   },
   "placement_rules":
