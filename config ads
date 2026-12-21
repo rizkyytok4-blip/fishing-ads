@@ -1,7 +1,7 @@
 {
   "ads_config_version": 1,
   "global_settings": {
-    "ads_enabled": false,
+    "ads_enabled": true,
     "is_test_mode": false,
     "show_ump_consent": true,
     "ad_network_priority": ["admob"]
